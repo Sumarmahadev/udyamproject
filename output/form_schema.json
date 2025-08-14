@@ -1,0 +1,48 @@
+{
+  "source": "https://udyamregistration.gov.in/UdyamRegistration.aspx",
+  "scraped_at_epoch": 1755095258,
+  "steps": [
+    {
+      "step": 1,
+      "title": "Aadhaar Verification with OTP",
+      "fields": [
+        {
+          "tag": "input",
+          "id": "ctl00_ContentPlaceHolder1_btnValidateAadhaar",
+          "name": "ctl00$ContentPlaceHolder1$btnValidateAadhaar",
+          "type": "submit",
+          "maxlength": null,
+          "pattern": null,
+          "placeholder": null,
+          "required": false,
+          "class": [
+            "btn",
+            "btn-primary"
+          ],
+          "label": null
+        }
+      ]
+    },
+    {
+      "step": 2,
+      "title": "PAN Verification",
+      "fields": []
+    }
+  ],
+  "ui": {
+    "buttons": [
+      {
+        "tag": "input",
+        "type": "submit",
+        "id": "ctl00_ContentPlaceHolder1_btnValidateAadhaar",
+        "name": "ctl00$ContentPlaceHolder1$btnValidateAadhaar",
+        "text": "Validate & Generate OTP"
+      }
+    ]
+  },
+  "validations": {
+    "PAN": "[A-Za-z]{5}[0-9]{4}[A-Za-z]{1}",
+    "AADHAAR": "\\d{12}",
+    "patterns_on_page": []
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "source": "https://udyamregistration.gov.in/UdyamRegistration.aspx",
+  "scraped_at_epoch": 0,
+  "steps": [
+    {
+      "step": 1,
+      "title": "Aadhaar Verification with OTP",
+      "fields": [
+        {
+          "tag": "input",
+          "id": "txtAadhaar",
+          "name": "txtAadhaar",
+          "type": "text",
+          "maxlength": "12",
+          "pattern": "\\d{12}",
+          "placeholder": "Enter Aadhaar Number",
+          "required": true,
+          "label": "Aadhaar Number"
+        },
+        {
+          "tag": "input",
+          "id": "txtNameAsPerAadhaar",
+          "name": "txtNameAsPerAadhaar",
+          "type": "text",
+          "maxlength": "100",
+          "placeholder": "Name as per Aadhaar",
+          "required": true,
+          "label": "Name of Entrepreneur"
+        },
+        {
+          "tag": "input",
+          "id": "txtOTP",
+          "name": "txtOTP",
+          "type": "text",
+          "maxlength": "6",
+          "placeholder": "Enter OTP",
+          "required": false,
+          "label": "OTP (sent to registered mobile)"
+        }
+      ]
+    },
+    {
+      "step": 2,
+      "title": "PAN Verification",
+      "fields": [
+        {
+          "tag": "input",
+          "id": "txtPAN",
+          "name": "txtPAN",
+          "type": "text",
+          "maxlength": "10",
+          "pattern": "[A-Za-z]{5}[0-9]{4}[A-Za-z]{1}",
+          "placeholder": "Enter PAN",
+          "required": true,
+          "label": "PAN Number"
+        }
+      ]
+    }
+  ],
+  "ui": {
+    "buttons": [
+      {
+        "tag": "button",
+        "id": "btnAadhaarOTP",
+        "text": "Validate & Generate OTP"
+      },
+      {
+        "tag": "button",
+        "id": "btnValidatePAN",
+        "text": "Validate PAN"
+      }
+    ]
+  },
+  "validations": {
+    "PAN": "[A-Za-z]{5}[0-9]{4}[A-Za-z]{1}",
+    "AADHAAR": "\\d{12}",
+    "patterns_on_page": []
+  }
+}
